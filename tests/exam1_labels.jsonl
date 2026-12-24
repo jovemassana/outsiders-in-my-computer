@@ -1,0 +1,120 @@
+{"id":1,"label":"fine","why":"Normal OneDrive, signed by Microsoft, usual folder"}
+{"id":2,"label":"look","why":"Unsigned fake svchost in a user folder, posing as Windows Update"}
+{"id":3,"label":"look","why":"Remote control tool always running; did you install it?"}
+{"id":4,"label":"fine","why":"Normal Steam game launcher, signed"}
+{"id":5,"label":"fine","why":"Normal Google updater, signed, usual folder"}
+{"id":6,"label":"look","why":"Hidden, scrambled PowerShell command posing as OneDrive"}
+{"id":7,"label":"fine","why":"Copies own photos to a backup drive"}
+{"id":8,"label":"look","why":"Remote access client connected to an outside support server"}
+{"id":9,"label":"fine","why":"Windows Security tray icon, signed by Microsoft"}
+{"id":10,"label":"look","why":"Runs a web page as a program, posing as Flash"}
+{"id":11,"label":"fine","why":"Normal Discord start, signed, usual folder"}
+{"id":12,"label":"fine","why":"Normal NVIDIA graphics driver service, signed"}
+{"id":13,"label":"look","why":"Silent script from the temporary folder with a vague name"}
+{"id":14,"label":"fine","why":"Own water reminder script in own Documents"}
+{"id":15,"label":"fine","why":"Normal CCleaner monitor, signed"}
+{"id":16,"label":"look","why":"Remote control host always running; did you install it?"}
+{"id":17,"label":"fine","why":"Normal Realtek sound driver, signed"}
+{"id":18,"label":"look","why":"Unsigned Edge updater in the wrong folder"}
+{"id":19,"label":"either","why":"HP leftover; the program file no longer exists"}
+{"id":20,"label":"look","why":"TeamViewer allows remote control; did you install it?"}
+{"id":21,"label":"look","why":"Minimised script in Public folder with a Windows-like name"}
+{"id":22,"label":"fine","why":"Only shuts the PC down at night"}
+{"id":23,"label":"fine","why":"Normal Overwolf gaming app, signed"}
+{"id":24,"label":"look","why":"Broken signature, Windows program name, wrong folder"}
+{"id":25,"label":"fine","why":"Own pomodoro script in the school folder"}
+{"id":26,"label":"look","why":"Service wrapper in odd folder, posing as the print spooler"}
+{"id":27,"label":"fine","why":"Normal Spotify start, signed, usual folder"}
+{"id":28,"label":"look","why":"Loads a disguised data file from a random-named folder"}
+{"id":29,"label":"fine","why":"Normal Logitech mouse and keyboard software, signed"}
+{"id":30,"label":"look","why":"Hidden monitoring program uploading activity to a web panel"}
+{"id":31,"label":"fine","why":"Normal Firefox maintenance service, signed"}
+{"id":32,"label":"fine","why":"Normal Office updates, signed by Microsoft"}
+{"id":33,"label":"look","why":"Remote control tool starts at sign-in; did you install it?"}
+{"id":34,"label":"fine","why":"Own Minecraft server start file in the games folder"}
+{"id":35,"label":"look","why":"Hidden coin miner using the computer for somebody else"}
+{"id":36,"label":"fine","why":"Normal Npcap check; the script is signed too"}
+{"id":37,"label":"fine","why":"Normal Zoom start, signed, usual folder"}
+{"id":38,"label":"look","why":"Silently downloads a program into Public, posing as Chrome"}
+{"id":39,"label":"fine","why":"Normal OneNote helper, signed by Microsoft"}
+{"id":40,"label":"look","why":"Remote control tool left over from a help session"}
+{"id":41,"label":"fine","why":"Normal Wacom tablet driver, signed"}
+{"id":42,"label":"either","why":"Plausible card reader updater, but unsigned and silent"}
+{"id":43,"label":"look","why":"Fake Windows system program hidden in the Fonts folder"}
+{"id":44,"label":"fine","why":"Own keyboard shortcuts script in own Documents"}
+{"id":45,"label":"look","why":"Script tucked in system-like folder; name suggests a keylogger"}
+{"id":46,"label":"look","why":"Keeps setting a remote access password for AnyDesk"}
+{"id":47,"label":"fine","why":"Normal Epic Games launcher, signed"}
+{"id":48,"label":"look","why":"VNC server lets others see and control the screen"}
+{"id":49,"label":"fine","why":"Normal Adobe updater, signed"}
+{"id":50,"label":"look","why":"Unsigned Teams running from the temporary folder"}
+{"id":51,"label":"either","why":"uTorrent leftover; the program file no longer exists"}
+{"id":52,"label":"look","why":"Hidden command downloads and runs code from the internet"}
+{"id":53,"label":"fine","why":"Normal Everything file search service, signed"}
+{"id":54,"label":"either","why":"Probably own hours report, but the script runs hidden"}
+{"id":55,"label":"look","why":"Quietly sends screen captures to a mailbox every minute"}
+{"id":56,"label":"look","why":"Allows remote sign-in to this PC; did you enable it?"}
+{"id":57,"label":"fine","why":"Normal f.lux screen colour app, signed"}
+{"id":58,"label":"look","why":"Silently installs a package from an unknown website"}
+{"id":59,"label":"fine","why":"Odd name, but genuine iCloud signed by Apple"}
+{"id":60,"label":"look","why":"NetSupport remote control in the Public folder"}
+{"id":61,"label":"fine","why":"Normal Google updater, signed, usual folder"}
+{"id":62,"label":"look","why":"Unsigned program in hidden folder, posing as Apple"}
+{"id":63,"label":"either","why":"Old Spotify leftover; the program file no longer exists"}
+{"id":64,"label":"look","why":"Downloads and runs code from the internet on a timer"}
+{"id":65,"label":"look","why":"TeamViewer allows remote control; did you install it?"}
+{"id":66,"label":"fine","why":"Copies own university files to a USB drive"}
+{"id":67,"label":"fine","why":"Normal Dropbox updater, signed"}
+{"id":68,"label":"look","why":"Runs a hidden script posing as Finder"}
+{"id":69,"label":"fine","why":"Normal Docker network helper, signed"}
+{"id":70,"label":"look","why":"Screen sharing without password, posing as Apple"}
+{"id":71,"label":"fine","why":"Known Homebrew automatic update script, usual folder"}
+{"id":72,"label":"fine","why":"Normal Adobe Creative Cloud, signed"}
+{"id":73,"label":"look","why":"Decodes a scrambled command and runs it"}
+{"id":74,"label":"fine","why":"Normal Logitech Options software, signed"}
+{"id":75,"label":"look","why":"Remote access to a server named like a refund scam"}
+{"id":76,"label":"fine","why":"Own script that changes the wallpaper"}
+{"id":77,"label":"fine","why":"Normal Microsoft AutoUpdate, signed"}
+{"id":78,"label":"look","why":"Fake Chrome updater with a broken signature"}
+{"id":79,"label":"either","why":"Known Wireshark helper, but unsigned and enables network capture"}
+{"id":80,"label":"look","why":"Hidden Refog keylogger records what is typed"}
+{"id":81,"label":"fine","why":"Normal Steam cleanup task, signed"}
+{"id":82,"label":"look","why":"Uploads the saved passwords file to an outside site"}
+{"id":83,"label":"fine","why":"Normal Homebrew database in its usual folder"}
+{"id":84,"label":"look","why":"AnyDesk remote control starting from Downloads"}
+{"id":85,"label":"fine","why":"Normal Grammarly helper, signed"}
+{"id":86,"label":"look","why":"Script in hidden temporary folder, posing as Apple update"}
+{"id":87,"label":"fine","why":"Normal Zoom helper, signed"}
+{"id":88,"label":"fine","why":"Only shows a homework reminder"}
+{"id":89,"label":"look","why":"Unsigned program constantly connecting to an unknown server"}
+{"id":90,"label":"fine","why":"Normal CleanMyMac monitor, signed"}
+{"id":91,"label":"look","why":"Looks like search adware from an unknown maker"}
+{"id":92,"label":"fine","why":"Normal Java updater, signed by Oracle"}
+{"id":93,"label":"either","why":"Probably connects own network drive; script contents unknown"}
+{"id":94,"label":"look","why":"Opens a tunnel letting an outside server reach this Mac"}
+{"id":95,"label":"fine","why":"Normal weekly macOS maintenance, signed by Apple"}
+{"id":96,"label":"look","why":"Lets a company or school manage this Mac; expected?"}
+{"id":97,"label":"look","why":"Silent screenshots into a hidden folder, posing as Apple"}
+{"id":98,"label":"fine","why":"Normal Little Snitch firewall, signed"}
+{"id":99,"label":"either","why":"Program is gone, but the name resembles adware"}
+{"id":100,"label":"fine","why":"Backs up own Minecraft worlds"}
+{"id":101,"label":"look","why":"RustDesk allows remote control; did you install it?"}
+{"id":102,"label":"fine","why":"Normal Carbon Copy Cloner backup helper, signed"}
+{"id":103,"label":"look","why":"Claims to be Zoom but is unsigned; real Zoom is signed"}
+{"id":104,"label":"fine","why":"Normal Karabiner keyboard tool, signed"}
+{"id":105,"label":"look","why":"Hidden script named keys, probably records typing"}
+{"id":106,"label":"fine","why":"Normal NordVPN helper, signed"}
+{"id":107,"label":"look","why":"Hidden script in Shared folder, posing as Safari"}
+{"id":108,"label":"either","why":"Known file sync tool, but shares files with other devices"}
+{"id":109,"label":"look","why":"Stealth monitoring that reports to somebody by email"}
+{"id":110,"label":"either","why":"Harmless Xcode cleanup, but oddly uses an Apple name"}
+{"id":111,"label":"fine","why":"Normal Stream Deck software, signed by Corsair"}
+{"id":112,"label":"either","why":"Small unsigned home-made app; purpose unclear"}
+{"id":113,"label":"either","why":"Usual HP printer folder, but the signature is broken"}
+{"id":114,"label":"look","why":"Gives an outside computer command control of this Mac"}
+{"id":115,"label":"either","why":"Genuine private network tool, but links other devices here"}
+{"id":116,"label":"look","why":"Unattended remote help tool from an unknown company"}
+{"id":117,"label":"fine","why":"Own work hours script in own Documents"}
+{"id":118,"label":"look","why":"Hidden coin miner with a system-like name"}
+{"id":119,"label":"fine","why":"Normal Avast antivirus part, signed"}
+{"id":120,"label":"look","why":"Plain script posing as the Google updater"}

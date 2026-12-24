@@ -1,0 +1,120 @@
+{"id":1001,"label":"fine","why":"Normal OneDrive, usual folder, signed by Microsoft"}
+{"id":1002,"label":"look","why":"TeamViewer lets others control the screen; did you install it?"}
+{"id":1003,"label":"look","why":"Hidden script in a public folder posing as Windows"}
+{"id":1004,"label":"fine","why":"Normal Dropbox updater, signed by Dropbox"}
+{"id":1005,"label":"look","why":"Apple name, but runs a script from a hidden folder"}
+{"id":1006,"label":"fine","why":"Normal Realtek sound driver helper, signed"}
+{"id":1007,"label":"look","why":"AnyDesk remote control running from an unusual folder"}
+{"id":1008,"label":"fine","why":"Little Snitch firewall, signed by its real maker"}
+{"id":1009,"label":"fine","why":"Normal Discord start, signed"}
+{"id":1010,"label":"look","why":"Google name, but unsigned and in the wrong folder"}
+{"id":1011,"label":"look","why":"Hidden family monitoring that uploads to a web panel"}
+{"id":1012,"label":"fine","why":"Known Homebrew automatic update script in its usual place"}
+{"id":1013,"label":"look","why":"Hidden PowerShell with a scrambled command and security-sounding name"}
+{"id":1014,"label":"fine","why":"Epson scanner service, signed by Epson"}
+{"id":1015,"label":"fine","why":"Logitech mouse and keyboard software, signed"}
+{"id":1016,"label":"look","why":"ScreenConnect remote access connected to an outside relay"}
+{"id":1017,"label":"fine","why":"Normal Opera browser updater, signed"}
+{"id":1018,"label":"look","why":"Windows program name, unsigned, in the wrong folder"}
+{"id":1019,"label":"look","why":"Secretly takes screenshots and uploads them"}
+{"id":1020,"label":"fine","why":"Normal 1Password launcher, signed"}
+{"id":1021,"label":"either","why":"Unknown Windows-like service, but its file is missing"}
+{"id":1022,"label":"fine","why":"KakaoTalk chat app, signed, usual folder"}
+{"id":1023,"label":"fine","why":"Normal Google updater, signed"}
+{"id":1024,"label":"look","why":"Unsigned program in a hidden folder posing as Finder"}
+{"id":1025,"label":"fine","why":"Copies photos to a home backup drive"}
+{"id":1026,"label":"look","why":"Spotify signature is broken; file may have been changed"}
+{"id":1027,"label":"fine","why":"Normal Steam cleanup helper, signed by Valve"}
+{"id":1028,"label":"look","why":"Adobe helper with high rights and a broken signature"}
+{"id":1029,"label":"look","why":"TightVNC lets others see and control the screen"}
+{"id":1030,"label":"either","why":"Plausible audio mixer tool in Program Files, but unsigned"}
+{"id":1031,"label":"fine","why":"Own bookkeeping script in Documents, sends nothing visible"}
+{"id":1032,"label":"look","why":"Silent remote control tool in a hidden shared folder"}
+{"id":1033,"label":"look","why":"Runs code from the web under a dead Flash name"}
+{"id":1034,"label":"fine","why":"Zalo chat app, signed by its maker"}
+{"id":1035,"label":"fine","why":"Normal NordVPN launcher, signed"}
+{"id":1036,"label":"look","why":"Unsigned service wrapper hiding behind a Windows audio name"}
+{"id":1037,"label":"look","why":"Unsigned system-sounding service with a hidden settings file"}
+{"id":1038,"label":"fine","why":"ASUS hotkey tool in driver folder, signed"}
+{"id":1039,"label":"fine","why":"Karabiner keyboard tool, signed by its known author"}
+{"id":1040,"label":"look","why":"Stealth monitoring software with a disguised file name"}
+{"id":1041,"label":"fine","why":"Normal Backblaze backup menu, signed"}
+{"id":1042,"label":"look","why":"Apple audio name, but runs a script from a cache"}
+{"id":1043,"label":"fine","why":"Normal MySQL database, usual folder, signed by Oracle"}
+{"id":1044,"label":"look","why":"Remote support tool; do you know who set it up?"}
+{"id":1045,"label":"fine","why":"Normal Docker network helper, signed"}
+{"id":1046,"label":"look","why":"Unpacks a scrambled command and runs it"}
+{"id":1047,"label":"either","why":"Plausible own backup, but sends Documents to an unnamed cloud"}
+{"id":1048,"label":"look","why":"Uploads a likely keystroke log under an Office name"}
+{"id":1049,"label":"fine","why":"Canon scanner helper, signed by Canon"}
+{"id":1050,"label":"look","why":"AnyDesk remote control running from Downloads"}
+{"id":1051,"label":"look","why":"Fake-looking Steam, unsigned, in a temporary folder"}
+{"id":1052,"label":"fine","why":"Normal game anti-cheat, signed by Epic"}
+{"id":1053,"label":"either","why":"File is gone; probably a leftover, though from a hidden folder"}
+{"id":1054,"label":"fine","why":"Normal Nextcloud file sync, signed"}
+{"id":1055,"label":"look","why":"Records keys and clipboard and emails them out"}
+{"id":1056,"label":"look","why":"Unsigned illegal activation tool, often carries malware"}
+{"id":1057,"label":"fine","why":"Wacom drawing tablet driver, signed"}
+{"id":1058,"label":"fine","why":"Known banking security module, signed by Topaz"}
+{"id":1059,"label":"look","why":"Unsigned program in Temp connecting to an outside address"}
+{"id":1060,"label":"fine","why":"Normal Homebrew database in its standard folder"}
+{"id":1061,"label":"look","why":"Hidden Zoom helper that listens, with a broken signature"}
+{"id":1062,"label":"look","why":"Runs code hidden in a data file under HP's name"}
+{"id":1063,"label":"fine","why":"Known Yandex keyboard layout switcher, signed"}
+{"id":1064,"label":"look","why":"Silent hidden monitor reporting to a website"}
+{"id":1065,"label":"either","why":"File missing; harmless-looking leftover of a Ledger update"}
+{"id":1066,"label":"look","why":"Splashtop lets others see and control the screen"}
+{"id":1067,"label":"look","why":"Coin miner pretending to be an NVIDIA update"}
+{"id":1068,"label":"fine","why":"Own script for backing up to a home drive"}
+{"id":1069,"label":"fine","why":"Own keyboard shortcut script, signed AutoHotkey"}
+{"id":1070,"label":"look","why":"Unsigned fake Discord in a hidden temporary folder"}
+{"id":1071,"label":"fine","why":"Music software licence service, signed by PACE"}
+{"id":1072,"label":"look","why":"Vague name starts an unknown task hidden among Windows tasks"}
+{"id":1073,"label":"fine","why":"Known Korean banking security program, signed"}
+{"id":1074,"label":"look","why":"Unsigned activator for cracked apps that keeps running"}
+{"id":1075,"label":"fine","why":"Normal Microsoft updater for Mac, signed"}
+{"id":1076,"label":"look","why":"NetSupport remote control disguised as a Teams helper"}
+{"id":1077,"label":"fine","why":"Normal Slack start, signed"}
+{"id":1078,"label":"look","why":"Opens a way into this Mac from an outside server"}
+{"id":1079,"label":"look","why":"MeshAgent remote control under a disguised name"}
+{"id":1080,"label":"fine","why":"BetterTouchTool, signed by its real maker"}
+{"id":1081,"label":"fine","why":"Own university weather script, signed Python"}
+{"id":1082,"label":"look","why":"Hidden script sends your location to somebody"}
+{"id":1083,"label":"fine","why":"Normal Microsoft Office update service, signed"}
+{"id":1084,"label":"look","why":"Intel name, wrong folder and broken signature"}
+{"id":1085,"label":"either","why":"File missing; probably an old Spotify leftover"}
+{"id":1086,"label":"look","why":"Company management agent; lets an administrator control this Mac"}
+{"id":1087,"label":"either","why":"Signed IT firm script, but name and job do not match"}
+{"id":1088,"label":"look","why":"Unsigned hidden program sends your photos to a stranger's server"}
+{"id":1089,"label":"fine","why":"Normal Garmin watch software, signed"}
+{"id":1090,"label":"fine","why":"Proton VPN helper, signed by Proton"}
+{"id":1091,"label":"look","why":"Remote access connected to a refund helpdesk, typical scam"}
+{"id":1092,"label":"fine","why":"Known backup tool copying Documents to a local drive"}
+{"id":1093,"label":"look","why":"Lenovo name, but runs a script from public Music folder"}
+{"id":1094,"label":"fine","why":"LINE chat app, signed by its maker"}
+{"id":1095,"label":"fine","why":"Normal Grammarly helper, signed"}
+{"id":1096,"label":"look","why":"RustDesk lets others see and control the screen"}
+{"id":1097,"label":"fine","why":"Just opens the Anki flashcard app"}
+{"id":1098,"label":"fine","why":"Normal CCleaner task, signed by its maker"}
+{"id":1099,"label":"look","why":"VNC server lets others see and control the screen"}
+{"id":1100,"label":"fine","why":"Wallpaper Engine from Steam, signed by its author"}
+{"id":1101,"label":"look","why":"Safari name, but downloads an unknown file regularly"}
+{"id":1102,"label":"look","why":"Service from a cracked game with a broken Microsoft signature"}
+{"id":1103,"label":"fine","why":"Known Syncthing file sync, signed by its maker"}
+{"id":1104,"label":"look","why":"Parental monitoring running hidden, without an icon"}
+{"id":1105,"label":"fine","why":"ScanSnap scanner helper, signed by PFU"}
+{"id":1106,"label":"fine","why":"Normal Microsoft Edge updater, signed"}
+{"id":1107,"label":"look","why":"Silent remote control left in a support session folder"}
+{"id":1108,"label":"fine","why":"Card reader service, signed by REINER SCT"}
+{"id":1109,"label":"fine","why":"Normal Java updater, signed by Oracle"}
+{"id":1110,"label":"look","why":"Notepad name, but runs a program from an internet share"}
+{"id":1111,"label":"fine","why":"Elgato Stream Deck software, signed"}
+{"id":1112,"label":"look","why":"Hidden fake printer program listening for outside connections"}
+{"id":1113,"label":"fine","why":"Own developer script that cleans a cache"}
+{"id":1114,"label":"fine","why":"Normal CleanMyMac updater, signed by MacPaw"}
+{"id":1115,"label":"look","why":"Atera remote management disguised as WinZip"}
+{"id":1116,"label":"fine","why":"Normal Send to Kindle app, signed by Amazon"}
+{"id":1117,"label":"fine","why":"Security key software, signed by Thales"}
+{"id":1118,"label":"either","why":"Known private network tool, but unsigned and allows remote connections"}
+{"id":1119,"label":"look","why":"Calendar name, but reports to a suspicious control server"}
+{"id":1120,"label":"look","why":"Emails browser history to somebody under a system-like name"}

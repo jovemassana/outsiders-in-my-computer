@@ -1,0 +1,24 @@
+name: tests
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-latest
+    env:
+      BASH_EXE: C:\Program Files\Git\bin\bash.exe
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - shell: cmd
+        run: python tests/score.py tests/exam2_cases.jsonl tests/exam2_labels.jsonl --need 56 48
+      - shell: cmd
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File tests/plant_windows.ps1
+  mac:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: BASH_EXE=/bin/bash python3 tests/score.py tests/exam2_cases.jsonl tests/exam2_labels.jsonl --need 27 24
+      - run: /bin/bash tests/plant_mac.sh
