@@ -1,6 +1,6 @@
 # outsiders-in-my-computer
 
-**Can somebody else get into your computer? One file for Windows, one for Mac. It answers in plain words.**
+**Can somebody else get into your computer? One file looks, changes nothing and answers in plain words.** Get it for [Windows](windows.ps1) or [Mac](mac.sh).
 
 You let a "support technician" connect once. An old work account is still linked. An ex set up the laptop. Would you know?
 
@@ -30,7 +30,7 @@ FINE: 96 more
 
 ## Try it in one minute
 
-Download `windows.ps1` or `mac.sh` from this page and read it first: it is plain text. Never run a line from a stranger that you cannot read, this one included.
+Open [windows.ps1](windows.ps1) or [mac.sh](mac.sh) and read it first: it is plain text. The download button is above the text. Never run a line from a stranger that you cannot read, this one included.
 
 **Windows**: open PowerShell and paste both lines.
 

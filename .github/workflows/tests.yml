@@ -15,10 +15,14 @@ jobs:
       - shell: cmd
         run: python tests/score.py tests/exam2_cases.jsonl tests/exam2_labels.jsonl --need 56 48
       - shell: cmd
+        run: python tests/score.py tests/email_cases.jsonl tests/email_labels.jsonl --need 8 8
+      - shell: cmd
         run: powershell -NoProfile -ExecutionPolicy Bypass -File tests/plant_windows.ps1
   mac:
     runs-on: macos-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - run: BASH_EXE=/bin/bash python3 tests/score.py tests/exam2_cases.jsonl tests/exam2_labels.jsonl --need 27 24
+      - run: BASH_EXE=/bin/bash python3 tests/score.py tests/email_cases.jsonl tests/email_labels.jsonl --need 4 4
+      - run: python3 tests/test_no_keys.py
       - run: /bin/bash tests/plant_mac.sh

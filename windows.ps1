@@ -11,7 +11,11 @@ $RemoteTools = 'TeamViewer|AnyDesk|RustDesk|ScreenConnect|ConnectWise|Splashtop|
 $Runners = 'python\w*|pyw?|powershell|pwsh|cmd|wscript|cscript|mshta|rundll32|regsvr32|node|bash|wsl|msiexec|java\w*|conhost|forfiles|installutil|msbuild|autohotkey\w*|autoit\w*|nssm|srvany|winsw\w*'
 # Honest programs that open a door: whoever is on the other side can get in, look or listen.
 $Doors = 'sshd|ngrok|cloudflared|frpc|chisel|plink|psexesvc|screencapture|jamf\w*|kandji\w*|mosyle\w*|intune\w*|hexnode\w*|addigy\w*|jumpcloud[\w-]*|manageengine\w*|meshagent\w*'
-$Watching = '(?i)(^|\W)(hidden|hide|stealth|invisible|silent-?watch|keylog\w*|screenshots?|spy\w*)(\W|$)|--?(upload|report(-?to)?|send-?to|exfil\w*)\b[ =:]|(monitor|watch|track|keylog|spy|surveil)\w*.*https?:|[\w.+-]+@[\w-]+\.[a-z]{2,}'
+# An e-mail address in a line counts only next to a word for sending or recording: many honest programs name the account they serve.
+$Sending = 'smtp|send|sends|sending|reports?|logs?|logger|logfile|keylog\w*|capture\w*|record\w*'
+$Address = '[\w.+-]+@[\w-]+\.[a-z]{2,}'
+$Watching = '(?i)(^|\W)(hidden|hide|stealth|invisible|silent-?watch|keylog\w*|screenshots?|spy\w*)(\W|$)|--?(upload|report(-?to)?|send-?to|exfil\w*)\b[ =:]|(monitor|watch|track|keylog|spy|surveil)\w*.*https?:|' +
+    "(^|[^a-z0-9])($Sending)([^a-z0-9].*)?[^\w.+-]$Address|$Address[\w.-]*[^\w.-](.*[^a-z0-9])?($Sending)([^a-z0-9]|`$)"
 $WindowsNames = 'svchost|lsass|csrss|winlogon|services|smss|wininit|explorer|taskhostw|spoolsv|dwm|conhost|runtimebroker|ctfmon|sihost|dllhost|searchindexer|rundll32'
 
 function New-Answer([string]$mark, [string]$why) { [pscustomobject]@{ Mark = $mark; Why = $why } }

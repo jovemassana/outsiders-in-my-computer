@@ -12,7 +12,10 @@ RUNNERS='^(python[0-9.]*|osascript|sh|bash|zsh|dash|ksh|tcsh|perl|ruby|node|php|
 # Honest programs that open a door: whoever is on the other side can get in, look or listen.
 WRAPPERS='^(open|nice|caffeinate|arch|xargs|expect)$'
 DOORS='^(sshd|ngrok|cloudflared|frpc|chisel|screencapture|jamf.*|kandji.*|mosyle.*|intune.*|hexnode.*|addigy.*|jumpcloud.*|manageengine.*)$'
-WATCHING='(^|[^[:alnum:]])(hidden|hide|stealth|invisible|silent-?watch|keylog[[:alnum:]]*|screenshots?|spy[[:alnum:]]*)([^[:alnum:]]|$)|--?(upload|report(-?to)?|send-?to|exfil[[:alnum:]]*)[ =:]|(monitor|watch|track|keylog|spy|surveil)[[:alnum:]]*.*https?:|[[:alnum:]._+-]+@[[:alnum:]-]+\.[a-z][a-z]'
+# An e-mail address in a line counts only next to a word for sending or recording: many honest programs name the account they serve.
+SENDING='smtp|send|sends|sending|reports?|logs?|logger|logfile|keylog[[:alnum:]]*|capture[[:alnum:]]*|record[[:alnum:]]*'
+ADDRESS='[[:alnum:]._+-]+@[[:alnum:]-]+\.[a-z][a-z]'
+WATCHING='(^|[^[:alnum:]])(hidden|hide|stealth|invisible|silent-?watch|keylog[[:alnum:]]*|screenshots?|spy[[:alnum:]]*)([^[:alnum:]]|$)|--?(upload|report(-?to)?|send-?to|exfil[[:alnum:]]*)[ =:]|(monitor|watch|track|keylog|spy|surveil)[[:alnum:]]*.*https?:|(^|[^[:alnum:]])('"$SENDING"')([^[:alnum:]].*)?[^[:alnum:]._+-]'"$ADDRESS"'|'"$ADDRESS"'[[:alnum:]._-]*[^[:alnum:]._-](.*[^[:alnum:]])?('"$SENDING"')([^[:alnum:]]|$)'
 
 MARK=''; WHY=''
 answer() { MARK="$1"; WHY="$2"; }
