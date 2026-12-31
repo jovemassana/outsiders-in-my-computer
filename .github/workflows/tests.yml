@@ -17,6 +17,10 @@ jobs:
       - shell: cmd
         run: python tests/score.py tests/email_cases.jsonl tests/email_labels.jsonl --need 8 8
       - shell: cmd
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File tests/pretend_windows.ps1
+      - shell: cmd
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File tests/pretend_windows.ps1 -Usual
+      - shell: cmd
         run: powershell -NoProfile -ExecutionPolicy Bypass -File tests/plant_windows.ps1
   mac:
     runs-on: macos-latest

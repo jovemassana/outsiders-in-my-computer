@@ -69,6 +69,18 @@ function Get-Answer($f) {
     return New-Answer 'fine' ''
 }
 
+function Get-OddStart([string]$place, [string]$target, [string]$value) {
+    # Places where a home PC normally has nothing. Returns nothing when the value is the usual one.
+    if (-not $value.Trim()) { return }
+    if ($place -eq 'shell') { if ($value.Trim('", ') -notmatch '(?i)^((%systemroot%|%windir%|[a-z]:\\windows)\\)?explorer(\.exe)?$') { return New-Answer 'LOOK' 'the Windows desktop program was replaced or something was added to it' }; return }
+    if ($place -eq 'script') { return New-Answer 'LOOK' 'an old, hidden way to start something when you sign in' }
+    if ($place -eq 'load') { return New-Answer 'ASK' 'it starts in a way that today''s programs no longer use. Do you know it?' }
+    if ($place -eq 'swap') {
+        if ($target -match '(?i)^(sethc|utilman|osk|magnify|narrator|displayswitch|atbroker)\.exe$') { return New-Answer 'LOOK' 'a help button of the sign-in screen opens something else: a way in without a password' }
+        return New-Answer 'ASK' 'when you open this program, Windows starts another one instead. Some tools for experts do that'
+    }
+}
+
 if ($MyInvocation.InvocationName -eq '.') { return }   # the tests load only the part above
 
 # ---------- reading the PC ----------
@@ -115,6 +127,17 @@ foreach ($d in [Environment]::GetFolderPath('Startup'), [Environment]::GetFolder
 $w = Get-ItemProperty 'HKLM:\Software\Microsoft\Windows NT\CurrentVersion\Winlogon'
 if ($w.Shell -and $w.Shell -ne 'explorer.exe') { Add-Found 'starts at sign-in' 'Windows desktop' $w.Shell (New-Answer 'LOOK' 'the Windows desktop program was replaced') }
 if ($w.Userinit -and $w.Userinit.Trim(', ') -ne "$env:SystemRoot\system32\userinit.exe") { Add-Found 'starts at sign-in' 'Windows sign-in' $w.Userinit (New-Answer 'LOOK' 'something was added to the Windows sign-in') }
+# Quieter places, most of them for one account only.
+$nt = 'Software\Microsoft\Windows NT\CurrentVersion'
+foreach ($o in @(
+    @('shell', 'Windows desktop', 'HKLM:\Software\Microsoft\Windows\CurrentVersion\Policies\System', 'Shell'),
+    @('shell', 'Windows desktop', "HKCU:\$nt\Winlogon", 'Shell'), @('shell', 'Windows desktop', 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Policies\System', 'Shell'),
+    @('script', 'sign-in script', 'HKCU:\Environment', 'UserInitMprLogonScript'),
+    @('load', 'old start line', "HKCU:\$nt\Windows", 'Load'), @('load', 'old start line', "HKCU:\$nt\Windows", 'Run'))) {
+    $v = [string](Get-ItemProperty $o[2]).($o[3]); $x = Get-OddStart $o[0] '' $v; if ($x) { Add-Found 'starts at sign-in' $o[1] $v $x } }
+# A program that Windows opens in place of another one.
+foreach ($k in "HKLM:\$nt\Image File Execution Options", "HKLM:\Software\WOW6432Node\Microsoft\Windows NT\CurrentVersion\Image File Execution Options") {
+    foreach ($i in Get-ChildItem $k) { foreach ($j in @($i) + @(Get-ChildItem $i.PSPath)) { $v = [string](Get-ItemProperty $j.PSPath).Debugger; $x = Get-OddStart 'swap' $i.PSChildName $v; if ($x) { Add-Found 'opens instead' $i.PSChildName $v $x } } } }
 foreach ($s in Get-CimInstance Win32_Service | Where-Object { $_.StartMode -eq 'Auto' -and $_.PathName -and $_.PathName -notmatch '(?i)^"?[a-z]:\\windows\\system32\\svchost\.exe' }) { Add-Command 'service' $s.DisplayName $s.PathName }
 # 2. What runs on a timer or an event
 foreach ($t in Get-ScheduledTask | Where-Object State -ne 'Disabled') { foreach ($a in $t.Actions | Where-Object Execute) { Add-Command 'on a timer' ($t.TaskPath + $t.TaskName) ("$($a.Execute) $($a.Arguments)".Trim()) } }

@@ -57,7 +57,7 @@ No password, nothing to install. It saves nothing and sends your results nowhere
 
 Most checks trust a program when its maker has signed it. AnyDesk is signed. So is software sold to watch a partner. A signature says who made a program, not that you wanted it.
 
-A program cannot know whether you wanted it. You can, in one second. So it asks, and it asks little: everything signed and ordinary goes into one line, "Who made the rest?", with the names of the makers.
+A program cannot know whether you wanted it. You can, in one second. So it asks, and it asks little: everything signed and ordinary goes into one line, "Who made the rest?", with the names of the makers. On Windows it leaves out Microsoft itself.
 
 ## How well does it work?
 
@@ -73,11 +73,14 @@ The first version pointed out 48 of the 56. Its misses had two causes: signed pr
 
 After this exam the last three misses were repaired as well. It now gets all 56, but that proves nothing: it has seen them.
 
+On Windows it now also reads four quieter places: the desktop program, the sign-in script and the old start lines of your own account, and programs that Windows was told to swap for another. The exam does not cover them. They were tried with invented values (`tests/pretend_windows.ps1`), and GitHub's test computer plants them for real (`tests/plant_windows.ps1`). Nobody has tried them on a computer that a stranger had changed.
+
 Count it yourself: `python tests/score.py tests/exam2_cases.jsonl tests/exam2_labels.jsonl --show`
 
 ## What it does not see
 
-- On a Mac: apps that open at sign-in, helpers inside apps, and profiles for the whole Mac. It tells you where to look.
+- On Windows: Store apps that open at sign-in (look in Settings, Apps, Startup), services that start only when needed or inside Windows' own service program, timers that name no program, PowerShell's own start file, sign-in scripts set by a company, screen savers, programs that start when another one closes, Windows' own files if somebody replaced them (such as the help buttons of the sign-in screen), and parts loaded into Windows, Office or the desktop.
+- On a Mac: apps that open at sign-in, helpers inside apps, and profiles for the whole Mac. It tells you where to look. Also Terminal's start files (such as `.zshrc`), the Mac's own timer folders, system extensions and add-ons to the sign-in screen.
 - Stolen passwords. Check the list of signed-in devices in your email account: it matters more than anything here.
 - Browser extensions, drivers, and anything built to hide from the system.
 - Some items that only an administrator may read. It says so when that happens.
